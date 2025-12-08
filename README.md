@@ -63,7 +63,7 @@ Before you begin, ensure you have:
 
 ```bash
 # If you have git
-git clone <your-repository-url>
+git clone https://github.com/Criptomaniaapp/sui-tokencreator.git
 cd frontend-nextjs
 
 # Or download and extract the ZIP file
