@@ -52,7 +52,7 @@ Before you begin, ensure you have:
 - **Node.js** 18.x or higher ([Download](https://nodejs.org/))
 - **npm** or **yarn** package manager
 - **Pinata Cloud Account** ([Sign up](https://pinata.cloud/))
-- **SUILab API Key** (Contact [SUILab](https://suilab.fun) or use public endpoint)
+- **SUILab API Key** ([Request here](https://docs.suilab.fun/apikey/requestapikey))
 - **SUI Wallet** browser extension ([Install](https://chrome.google.com/webstore/detail/sui-wallet))
 
 ---
@@ -570,7 +570,7 @@ The codebase is well-structured for extensions:
 
 ### Q: How do I get a SUILab API key?
 
-**A:** Contact SUILab at [https://suilab.fun](https://suilab.fun) or check if a public endpoint is available.
+**A:** Request your API key at [https://docs.suilab.fun/apikey/requestapikey](https://docs.suilab.fun/apikey/requestapikey).
 
 ### Q: The transaction failed. What should I do?
 
